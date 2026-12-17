@@ -3,98 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f2e9">
-  <meta name="description" content="Sundrel is a calm logic puzzle. Balance suns and moons, follow the clues, and play at your own pace.">
-  <title>Sundrel — a calm logic puzzle</title>
-  <style>
-    :root { color-scheme: light; --ink:#172a2a; --muted:#526260; --paper:#f6f2e9; --white:#fffdf8; --green:#245e55; --gold:#eab64d; --coral:#bd634b; --line:#d8d8ca; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink); font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-    a { color:inherit; }
-    .wrap { width:min(1100px, calc(100% - 40px)); margin:auto; }
-    header { height:82px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(23,42,42,.12); }
-    .brand { display:flex; align-items:center; gap:11px; text-decoration:none; font-size:20px; font-weight:750; letter-spacing:-.04em; }
-    .brand-mark { width:34px; height:34px; display:grid; place-items:center; border-radius:12px; color:var(--paper); background:var(--green); font-family:Georgia,serif; font-size:22px; }
-    .nav-link { font-size:14px; font-weight:650; text-decoration:none; padding:11px 16px; border:1px solid rgba(23,42,42,.23); border-radius:999px; }
-    .hero { display:grid; grid-template-columns:1.04fr .96fr; gap:56px; align-items:center; padding:78px 0 74px; }
-    .eyebrow { color:var(--green); text-transform:uppercase; letter-spacing:.16em; font-size:11px; font-weight:800; }
-    h1 { margin:18px 0 18px; max-width:570px; font-family:Georgia,"Times New Roman",serif; font-size:clamp(48px,7vw,78px); font-weight:500; line-height:.99; letter-spacing:-.055em; }
-    .intro { max-width:510px; color:var(--muted); font-size:18px; line-height:1.65; }
-    .actions { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-top:28px; }
-    .button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:999px; background:var(--green); color:white; font-size:14px; font-weight:700; text-decoration:none; box-shadow:0 5px 14px rgba(36,94,85,.16); }
-    .quiet-note { color:var(--muted); font-size:13px; }
-    .board-wrap { position:relative; padding:24px; border-radius:28px; background:#e9e5d8; box-shadow:0 22px 50px rgba(37,54,49,.09); transform:rotate(1.5deg); }
-    .board { display:grid; grid-template-columns:repeat(6,1fr); gap:7px; padding:12px; border:1px solid rgba(23,42,42,.13); border-radius:18px; background:var(--white); }
-    .cell { aspect-ratio:1; display:grid; place-items:center; border-radius:9px; background:#f4f1e8; font-size:clamp(19px,3vw,31px); line-height:1; }
-    .sun { color:var(--coral); }
-    .moon { color:var(--green); }
-    .empty { color:#b5b9ac; font-size:15px; }
-    .board-caption { display:flex; justify-content:space-between; gap:12px; padding:15px 3px 0; color:var(--muted); font-size:12px; }
-    .pill { position:absolute; display:flex; align-items:center; gap:8px; padding:10px 13px; border:1px solid rgba(23,42,42,.1); border-radius:14px; background:var(--white); color:var(--ink); font-size:12px; font-weight:700; box-shadow:0 8px 22px rgba(37,54,49,.08); }
-    .pill-top { top:-18px; right:-18px; }
-    .pill-bottom { bottom:16px; left:-24px; }
-    .pill-dot { width:9px; height:9px; border-radius:50%; background:var(--gold); }
-    .section { padding:56px 0 76px; border-top:1px solid rgba(23,42,42,.12); }
-    .section-head { max-width:620px; margin-bottom:30px; }
-    h2 { margin:12px 0; font-family:Georgia,"Times New Roman",serif; font-size:clamp(32px,4.5vw,47px); font-weight:500; letter-spacing:-.04em; }
-    .section-head p, .card p { color:var(--muted); line-height:1.65; }
-    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
-    .card { min-height:170px; padding:23px; border:1px solid rgba(23,42,42,.12); border-radius:19px; background:rgba(255,253,248,.66); }
-    .card-symbol { color:var(--coral); font-family:Georgia,serif; font-size:25px; }
-    h3 { margin:16px 0 8px; font-size:16px; }
-    .card p { margin:0; font-size:14px; }
-    footer { border-top:1px solid rgba(23,42,42,.12); padding:22px 0 30px; color:var(--muted); font-size:12px; }
-    .footer-row { display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
-    footer a { color:var(--green); font-weight:700; text-decoration:none; }
-    @media (max-width:760px) { .hero { grid-template-columns:1fr; gap:48px; padding:58px 0 58px; } .board-wrap { width:min(440px, calc(100% - 14px)); margin:0 auto; } .cards { grid-template-columns:1fr; } .card { min-height:auto; } .pill-top { right:-8px; } .pill-bottom { left:-10px; } }
-    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; } }
-  </style>
+  <meta http-equiv="refresh" content="0;url=https://sundrel.github.io/">
+  <link rel="canonical" href="https://sundrel.github.io/">
+  <title>Sundrel — official website</title>
+  <script>window.location.replace("https://sundrel.github.io/");</script>
 </head>
 <body>
-  <header class="wrap">
-    <a class="brand" href="#top" aria-label="Sundrel home"><span class="brand-mark" aria-hidden="true">S</span><span>Sundrel</span></a>
-    <a class="nav-link" href="https://apps.apple.com/app/id6840015539">View in the App Store</a>
-  </header>
-  <main id="top" class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <div>
-        <div class="eyebrow">A small moment of focus</div>
-        <h1 id="hero-title">Find a little balance.</h1>
-        <p class="intro">Sundrel is a calm logic puzzle about suns, moons, and the clues between them. Take your time, think through the board, and enjoy a fresh puzzle at your own pace.</p>
-        <div class="actions">
-          <a class="button" href="https://apps.apple.com/app/id6840015539">Get Sundrel for iPhone</a>
-          <span class="quiet-note">Free to play · Works offline</span>
-        </div>
-      </div>
-      <div class="board-wrap" aria-label="Illustration of a Sundrel puzzle board">
-        <div class="pill pill-top"><span class="pill-dot"></span>Three of each in every line</div>
-        <div class="board" role="img" aria-label="A six by six puzzle with sun and moon symbols">
-          <span class="cell sun">☼</span><span class="cell moon">☾</span><span class="cell empty">✳</span><span class="cell sun">☼</span><span class="cell moon">☾</span><span class="cell empty">✳</span>
-          <span class="cell moon">☾</span><span class="cell sun">☼</span><span class="cell moon">☾</span><span class="cell empty">✳</span><span class="cell sun">☼</span><span class="cell sun">☼</span>
-          <span class="cell empty">✳</span><span class="cell moon">☾</span><span class="cell sun">☼</span><span class="cell moon">☾</span><span class="cell empty">✳</span><span class="cell moon">☾</span>
-          <span class="cell sun">☼</span><span class="cell empty">✳</span><span class="cell moon">☾</span><span class="cell sun">☼</span><span class="cell moon">☾</span><span class="cell empty">✳</span>
-          <span class="cell moon">☾</span><span class="cell sun">☼</span><span class="cell empty">✳</span><span class="cell moon">☾</span><span class="cell sun">☼</span><span class="cell moon">☾</span>
-          <span class="cell empty">✳</span><span class="cell moon">☾</span><span class="cell sun">☼</span><span class="cell empty">✳</span><span class="cell moon">☾</span><span class="cell sun">☼</span>
-        </div>
-        <div class="board-caption"><span>6 × 6 board</span><span>Sun · Moon · Clues</span></div>
-        <div class="pill pill-bottom"><span class="pill-dot"></span>One thoughtful move at a time</div>
-      </div>
-    </section>
-    <section class="section" aria-labelledby="how-title">
-      <div class="section-head">
-        <div class="eyebrow">How to play</div>
-        <h2 id="how-title">Simple rules. Satisfying solves.</h2>
-        <p>Fill the board with a balanced mix of suns and moons, using the marks between neighboring cells to guide each decision.</p>
-      </div>
-      <div class="cards">
-        <article class="card"><div class="card-symbol" aria-hidden="true">☼ ☾</div><h3>Keep the balance</h3><p>Each row and column needs three suns and three moons.</p></article>
-        <article class="card"><div class="card-symbol" aria-hidden="true">↔</div><h3>Read the clues</h3><p>Neighbor marks show whether two cells must match or differ.</p></article>
-        <article class="card"><div class="card-symbol" aria-hidden="true">✦</div><h3>Play your way</h3><p>Take your time and use an optional hint whenever you need one.</p></article>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap footer-row"><span>© 2026 Sundrel. A calm puzzle for curious minds.</span><span><a href="https://olive-college-261.notion.site/Sundrel-Privacy-Policy-425d91595c8a81a2b215f778bdfc4d37">Privacy and support</a> · <a href="https://apps.apple.com/app/id6840015539">App Store</a></span></div>
-  </footer>
+  <p>Sundrel’s official website is now <a href="https://sundrel.github.io/">sundrel.github.io</a>.</p>
 </body>
 </html>
